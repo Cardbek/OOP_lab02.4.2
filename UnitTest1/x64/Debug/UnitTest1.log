@@ -1,0 +1,6 @@
+﻿  UnitTest1.cpp
+D:\Coding\OOP\lab2.4.2\lab2.4.2\Hex.cpp(31,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lab2.4.2\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lab2.4.2\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lab2.4.2\x64\Debug\UnitTest1.dll
